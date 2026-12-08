@@ -1,37 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About Us | Latest Education Hub</title>
   <meta name="description" content="Learn more about Latest Education Hub, our mission, and how we help students stay updated with education news, jobs, results, and quizzes.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://sandeepswami7426-oss.github.io/latest-education-hub/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Us | Latest Education Hub">
+  <meta property="og:description" content="Learn more about Latest Education Hub, our mission, and how we help students stay updated with education news, jobs, results, and quizzes.">
+  <meta property="og:url" content="https://sandeepswami7426-oss.github.io/latest-education-hub/about.html">
+  <meta property="og:image" content="https://sandeepswami7426-oss.github.io/latest-education-hub/logo.png">
+  <link rel="icon" href="logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="images/logo.png" type="image/png">
 </head>
-
 <body>
-  <div style="text-align: center; margin: 20px 0;">
-    <img src="images/logo.png" alt="Latest Education Hub Logo" style="max-width: 200px; border-radius: 8px;">
-  </div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="26" height="26"><span>Latest Education Hub</span></a>
+      <nav class="topbar-nav" aria-label="Main"><a href="index.html">Home</a><a href="jobs.html">Jobs</a><a href="results.html">Results</a><a href="education.html">Education</a><a href="current-affairs.html">Current Affairs</a><a href="quizzes.html">Quizzes</a></nav>
+    </div>
+  </header>
 
   <main>
-    <h2>📘 About Latest Education Hub</h2>
-    <p>Welcome to <strong>Latest Education Hub</strong> — your one-stop destination for reliable updates on:</p>
-    <ul>
-      <li>📚 Education News</li>
-      <li>🏛️ Government Jobs</li>
-      <li>📊 Exam Results</li>
-      <li>🌐 Current Affairs</li>
-      <li>🎮 Quizzes & Practice Tests</li>
-    </ul>
-
-    <p>Our mission is to simplify your preparation journey by providing timely updates, curated headlines, and interactive content — all in one place.</p>
-
-    <p>This site is maintained by a passionate developer focused on automation, discoverability, and clean design. We aim to keep students and aspirants informed and empowered.</p>
-
-    <section style="margin-top: 30px;">
-      <p><a href="index.html" style="color: #007bff;">🏠 Back to Homepage</a></p>
-    </section>
+    <div class="prose">
+      <h1 class="page-title">📘 About Latest Education Hub</h1>
+      <p>Latest Education Hub is a simple place for students and job aspirants to follow:</p>
+      <ul>
+        <li>📚 Education news</li>
+        <li>🏛️ Government jobs</li>
+        <li>📊 Exam results</li>
+        <li>🌐 Current affairs</li>
+        <li>🎮 Quizzes and practice</li>
+      </ul>
+      <p>Our aim is to make exam preparation easier by keeping the important headlines and practice material in one place.</p>
+      <h2>How it works</h2>
+      <p>Headlines are collected automatically from public Hindustan Times education feeds every few hours. Each headline links to the original article. We do not copy full articles.</p>
+      <h2>Disclaimer</h2>
+      <p>This is not an official government website. Please verify every date, vacancy and result on the official website before you apply or pay any fee.</p>
+      <p>The site is built and maintained by Sandeep Swami.</p>
+    </div>
   </main>
+
+  <footer class="site-footer">
+    <p><a href="about.html">About</a>·<a href="contact.html">Contact</a>·<a href="privacy.html">Privacy Policy</a></p>
+    <p>&copy; <span id="year">2026</span> Latest Education Hub · Designed by Sandeep Swami</p>
+    <p>Headlines are collected from public news feeds. Always verify details on the official website before applying.</p>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>

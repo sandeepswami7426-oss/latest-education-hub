@@ -1,519 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Latest Education Hub</title>
   <meta name="description" content="Get the latest updates on government jobs, education news, exam results, and practice quizzes — all in one place.">
-
-  <style>
-    :root{
-      --blue:#1861c6;
-      --muted:#6b7280;
-      --green:#22c55e;
-      --card:#ffffff;
-      --bg:#f3f4f6;
-      --logo-size:96px;
-      --radius:14px;
-    }
-    *{
-      box-sizing:border-box;
-      margin:0;
-      padding:0;
-    }
-    body{
-      margin:0;
-      font-family: "Segoe UI", Roboto, Arial, sans-serif;
-      background:var(--bg);
-      color:#0b1720;
-    }
-
-    /* Top Bar / Navbar */
-    .topbar{
-      position:sticky;
-      top:0;
-      z-index:20;
-      background:#0f172a;
-      color:#e5e7eb;
-      box-shadow:0 2px 12px rgba(15,23,42,0.5);
-    }
-    .topbar-inner{
-      max-width:1000px;
-      margin:0 auto;
-      padding:10px 16px;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:10px;
-    }
-    .topbar-logo{
-      font-size:15px;
-      font-weight:600;
-      display:flex;
-      align-items:center;
-      gap:6px;
-      white-space:nowrap;
-    }
-    .topbar-logo span{
-      display:inline-flex;
-      width:22px;
-      height:22px;
-      align-items:center;
-      justify-content:center;
-      border-radius:999px;
-      background:#1d4ed8;
-      font-size:13px;
-    }
-    .topbar-nav{
-      display:flex;
-      gap:10px;
-      flex-wrap:wrap;
-      justify-content:flex-end;
-    }
-    .topbar-nav a{
-      font-size:12px;
-      color:#e5e7eb;
-      text-decoration:none;
-      padding:4px 8px;
-      border-radius:999px;
-      border:1px solid transparent;
-    }
-    .topbar-nav a:hover{
-      border-color:rgba(148,163,184,0.7);
-      background:rgba(15,23,42,0.8);
-    }
-
-    main{
-      max-width:1000px;
-      margin:0 auto;
-      padding:16px;
-    }
-
-    /* Header / Hero */
-    .header-wrap{
-      background:linear-gradient(135deg,#ffffff,#e5f0ff);
-      border-radius:20px;
-      padding:18px 18px 20px 18px;
-      box-shadow:0 10px 30px rgba(15,23,42,0.08);
-      border:1px solid rgba(148,163,184,0.3);
-      margin-bottom:18px;
-    }
-    .header{
-      text-align:center;
-    }
-    .logo-circle{
-      width:var(--logo-size); height:var(--logo-size);
-      margin:0 auto 10px auto;
-      display:flex; align-items:center; justify-content:center;
-      border-radius:999px;
-      border:2px solid rgba(24,97,198,0.12);
-      background:#fff;
-      box-shadow: 0 6px 18px rgba(24,97,198,0.10);
-      overflow:hidden;
-    }
-    .logo-circle img{
-      width:68%; height:68%; object-fit:contain; display:block;
-    }
-
-    h1.site-title{
-      margin:0;
-      font-size:30px;
-      color:var(--blue);
-      font-weight:800;
-      letter-spacing:0.2px;
-    }
-    .subtitle{
-      margin-top:6px;
-      color:var(--muted);
-      font-size:14px;
-    }
-    .hero-badges{
-      margin-top:10px;
-      display:flex;
-      flex-wrap:wrap;
-      justify-content:center;
-      gap:8px;
-      font-size:12px;
-    }
-    .badge-soft{
-      padding:5px 10px;
-      border-radius:999px;
-      background:#e0edff;
-      color:#1d4ed8;
-      display:inline-flex;
-      align-items:center;
-      gap:4px;
-    }
-    .badge-live{
-      display:inline-flex;
-      align-items:center;
-      gap:4px;
-      background:var(--green);
-      color:#fff;
-      padding:5px 9px;
-      border-radius:999px;
-      font-size:12px;
-    }
-
-    /* Sections */
-    section{ margin:18px 0; }
-    h2{
-      margin:0 0 10px 0;
-      font-size:19px;
-      color:#0b2439;
-      display:flex;
-      align-items:center;
-      gap:8px;
-    }
-    .muted{
-      color:var(--muted);
-      font-size:0.9rem;
-    }
-
-    /* Cards & layout */
-    .card{
-      background:var(--card);
-      border-radius:var(--radius);
-      padding:14px 14px 12px 14px;
-      box-shadow:0 4px 14px rgba(15,23,42,0.06);
-      border:1px solid rgba(148,163,184,0.25);
-    }
-    .card + .card{
-      margin-top:10px;
-    }
-    .flex-row{
-      display:flex;
-      gap:14px;
-      flex-wrap:wrap;
-    }
-    .flex-col{
-      flex:1 1 260px;
-    }
-
-    /* Latest News list */
-    .updates-list{
-      list-style:none;
-      padding:0;
-      margin:10px 0 0 0;
-      font-size:0.9rem;
-    }
-    .updates-list li{
-      padding:6px 0;
-      border-bottom:1px dashed #e5e7eb;
-    }
-    .updates-list li:last-child{
-      border-bottom:none;
-    }
-    .tag{
-      display:inline-block;
-      font-size:11px;
-      padding:2px 6px;
-      border-radius:999px;
-      background:#eff6ff;
-      color:#1d4ed8;
-      margin-right:6px;
-    }
-    .time{
-      font-size:11px;
-      color:var(--muted);
-      margin-left:4px;
-    }
-
-    /* Quick Links */
-    .links p{
-      margin:8px 0;
-      font-size:15px;
-      color:var(--blue);
-    }
-    .links a{
-      color:var(--blue);
-      text-decoration:none;
-    }
-    .links a:hover{text-decoration:underline;}
-
-    /* Recent Update block */
-    .highlight-update{
-      font-size:0.92rem;
-      line-height:1.5;
-    }
-    .highlight-title{
-      font-weight:600;
-      margin-bottom:4px;
-    }
-
-    /* Details (FAQ style) */
-    details > summary{
-      cursor:pointer;
-      font-weight:600;
-      margin-bottom:6px;
-    }
-    details p{
-      margin:6px 0 0 0;
-      color:var(--muted);
-    }
-
-    /* AI box */
-    .ai-card{
-      background:#0f172a;
-      border:1px solid rgba(15,23,42,0.7);
-      padding:14px;
-      border-radius:var(--radius);
-      color:#e5e7eb;
-    }
-    .ai-card h3{
-      margin:0 0 6px 0;
-      font-size:15px;
-    }
-    .ai-layout{
-      display:flex;
-      gap:12px;
-      flex-wrap:wrap;
-    }
-    .ai-layout > div{
-      flex:1 1 260px;
-    }
-    textarea{
-      width:100%;
-      min-height:92px;
-      padding:10px;
-      border-radius:10px;
-      border:1px solid #1f2937;
-      resize:vertical;
-      font-family:inherit;
-      font-size:14px;
-      background:#020617;
-      color:#e5e7eb;
-    }
-    textarea::placeholder{
-      color:#6b7280;
-    }
-    button.generate{
-      width:100%;
-      margin-top:10px;
-      background:linear-gradient(180deg,var(--blue),#0f4aa3);
-      color:#fff;
-      border:none;
-      padding:12px;
-      border-radius:10px;
-      font-size:16px;
-      cursor:pointer;
-      box-shadow: 0 6px 18px rgba(24,97,198,0.30);
-    }
-    button.generate:hover{
-      filter:brightness(1.03);
-    }
-    pre#result{
-      margin-top:10px;
-      background:#020617;
-      border:1px solid #1f2937;
-      padding:10px;
-      border-radius:8px;
-      white-space:pre-wrap;
-      font-family:Menlo,monospace;
-      color:#e5e7eb;
-      font-size:12px;
-      max-height:260px;
-      overflow:auto;
-    }
-    .ai-hint{
-      font-size:11px;
-      color:#9ca3af;
-      margin-top:4px;
-    }
-
-    /* Footer note */
-    .footer-note{
-      margin:20px 0 10px 0;
-      text-align:center;
-      font-size:11px;
-      color:#9ca3af;
-    }
-
-    /* Responsive */
-    @media (max-width:560px){
-      :root{ --logo-size:78px; }
-      main{ padding:12px; }
-      h1.site-title{ font-size:23px; }
-      .header-wrap{ padding:14px 12px 16px 12px; }
-      .topbar-inner{ padding:8px 10px; }
-    }
-  </style>
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://sandeepswami7426-oss.github.io/latest-education-hub/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Latest Education Hub">
+  <meta property="og:description" content="Get the latest updates on government jobs, education news, exam results, and practice quizzes — all in one place.">
+  <meta property="og:url" content="https://sandeepswami7426-oss.github.io/latest-education-hub/">
+  <meta property="og:image" content="https://sandeepswami7426-oss.github.io/latest-education-hub/logo.png">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <!-- Sticky Topbar -->
-  <div class="topbar">
+  <header class="topbar">
     <div class="topbar-inner">
-      <div class="topbar-logo">
-        <span>LE</span> Latest Education Hub
-      </div>
-      <nav class="topbar-nav">
-        <a href="#latest">Latest</a>
-        <a href="#quick-links">Quick Links</a>
-        <a href="#recent">Recent Update</a>
-        <a href="#faq">FAQ</a>
-        <a href="#ai-helper">AI Helper</a>
-      </nav>
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="26" height="26"><span>Latest Education Hub</span></a>
+      <nav class="topbar-nav" aria-label="Main"><a href="index.html" class="active" aria-current="page">Home</a><a href="jobs.html">Jobs</a><a href="results.html">Results</a><a href="education.html">Education</a><a href="current-affairs.html">Current Affairs</a><a href="quizzes.html">Quizzes</a></nav>
     </div>
-  </div>
+  </header>
 
   <main>
-    <!-- Header / Hero -->
-    <div class="header-wrap">
-      <header class="header">
-        <div class="logo-circle">
-          <!-- apna logo file path yaha same rakho -->
-          <img src="images/logo.png" alt="Latest Education Hub Logo" onerror="this.style.display='none'">
-        </div>
-        <h1 class="site-title">Latest Education Hub</h1>
-        <div class="subtitle">Get the latest updates on govt jobs, exam results and quizzes</div>
-        <div class="hero-badges">
-          <span class="badge-soft">📚 Govt Jobs · Results · Current Affairs</span>
-          <span class="badge-live">✅ Live Updated</span>
-        </div>
-      </header>
-    </div>
-
-    <!-- Top row: Latest News + Quick Links -->
-    <section id="latest">
-      <div class="flex-row">
-        <!-- Latest News -->
-        <div class="flex-col">
-          <div class="card">
-            <h2>🔔 Latest News & Updates</h2>
-            <p class="muted">
-              ⏱ Last Updated: 02 November 2025, 05:18 AM
-            </p>
-            <ul class="updates-list">
-              <!-- Ye items sirf example hai, tum apne hisaab se change kar sakte ho -->
-              <li>
-                <span class="tag">Govt Job</span>
-                SSC GD 2025 notification released – apply online from 10 Nov 2025
-                <span class="time">Updated 1 hr ago</span>
-              </li>
-              <li>
-                <span class="tag">Result</span>
-                Rajasthan Board 10th supplementary result declared
-                <span class="time">Updated 3 hrs ago</span>
-              </li>
-              <li>
-                <span class="tag">Current Affairs</span>
-                Daily MCQ quiz for 01–02 Nov 2025 uploaded
-                <span class="time">Today</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Quick Links -->
-        <div class="flex-col" id="quick-links">
-          <div class="card links">
-            <h2>📘 Quick Links</h2>
-            <!-- Ye links tumhare original code se same rakhe -->
-            <p>• <a href="education.html">Education Updates</a></p>
-            <p>• <a href="jobs.html">Government Jobs</a></p>
-            <p>• <a href="current-affairs.html">Current Affairs</a></p>
-            <p>• <a href="results.html">Results</a></p>
-            <p>• <a href="quizzes.html">Quizzes</a></p>
-          </div>
-        </div>
+    <section class="hero">
+      <img src="logo.png" alt="Latest Education Hub logo" width="84" height="84">
+      <h1>Latest Education Hub</h1>
+      <p>Government jobs, exam results, education news and quizzes in one place</p>
+      <div class="badges">
+        <span class="badge">📚 Jobs · Results · Current Affairs</span>
+        <span class="badge live">🔄 Auto-updated</span>
       </div>
     </section>
 
-    <!-- Recent Update -->
-    <section id="recent">
-      <div class="card">
-        <h2>📰 Recent Update</h2>
-        <div class="highlight-update">
-          <div class="highlight-title">New Govt Job Highlight (Demo)</div>
-          <p>
-            Example: “Rajasthan Police Constable 2025 – 3500 vacancies, online form start from
-            15 November 2025. Eligibility: 12th pass. Last date: 15 December 2025.”
-          </p>
-          <p class="muted" style="margin-top:4px;">
-            Note: Ye text sirf demo ke liye hai. Isme tum apna real latest update daal sakte ho.
-          </p>
-        </div>
+    <section class="card" id="latest">
+      <h2>🔔 Latest News &amp; Updates</h2>
+      <p class="muted"><!--UPDATED:start-->Auto-updated every few hours<!--UPDATED:end--></p>
+      <ul class="news-list">
+        <!--NEWS:home:start-->
+        <li class="empty">Headlines will appear here after the next automatic update.</li>
+        <!--NEWS:home:end-->
+      </ul>
+    </section>
+
+    <section class="card" id="explore">
+      <h2>📘 Explore</h2>
+      <div class="grid">
+        <a class="tile" href="jobs.html"><b>🏛️ Government Jobs</b><span>Recruitment and vacancy news</span></a>
+        <a class="tile" href="results.html"><b>📊 Results</b><span>Exam results and answer keys</span></a>
+        <a class="tile" href="education.html"><b>📘 Education</b><span>Boards, admissions, policy</span></a>
+        <a class="tile" href="current-affairs.html"><b>🌐 Current Affairs</b><span>For competitive exams</span></a>
+        <a class="tile" href="quizzes.html"><b>🎮 Quizzes</b><span>Practice in 5 minutes</span></a>
       </div>
     </section>
 
-    <!-- FAQ / Info -->
-    <section id="faq">
-      <div class="card">
-        <h2>❓ How to use this site?</h2>
-      </div>
+    <section class="card" id="faq">
+      <h2>❓ How to use this site?</h2>
+      <details>
+        <summary>What is Latest Education Hub?</summary>
+        <p>A simple site that collects the latest headlines on government jobs, exam results, education news and current affairs, and adds practice quizzes, all in one place.</p>
+      </details>
+      <details>
+        <summary>Where do the headlines come from?</summary>
+        <p>From public Hindustan Times education feeds. Every headline links to the original article so you can read the full story.</p>
+      </details>
+      <details>
+        <summary>How often is the site updated?</summary>
+        <p>Headlines refresh automatically every few hours. The 'Last updated' time on each page shows when the latest refresh happened.</p>
+      </details>
+      <details>
+        <summary>Is this an official website?</summary>
+        <p>No. We are not connected to any government body or exam board. Always check the official notification before you apply or pay any fee.</p>
+      </details>
+      <details>
+        <summary>How do I use the quizzes?</summary>
+        <p>Open the Quizzes page, pick a topic, and answer 5 questions. You see the right answer and a short explanation after every question.</p>
+      </details>
     </section>
-
-    <!-- AI Helper -->
-    <section id="ai-helper">
-      <h2>🤖 AI Code Helper</h2>
-      <div class="ai-card">
-        <div class="ai-layout">
-          <div>
-            <h3>Ask coding questions or generate code</h3>
-            <p class="muted" style="margin:0 0 8px 0; color:#9ca3af;">
-              Example: “Make a HTML page for SSC jobs list” ya “Write Python code for simple calculator”.
-            </p>
-            <p class="ai-hint">
-              IMPORTANT: Real OpenAI API key <b>kabhi bhi</b> is HTML/JS file me mat daalna.
-              Backend (server) bana ke waha key secure rakho, yahan sirf us backend ko call karo.
-            </p>
-          </div>
-          <div>
-            <textarea id="prompt" placeholder="Type your coding question here..."></textarea>
-            <button class="generate" onclick="generateCode()">Generate Code</button>
-            <pre id="result" aria-live="polite"></pre>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="footer-note">
-      © <span id="year"></span> Latest Education Hub · Designed by Sandeep Swami<br>
-      <span style="font-size:10px;">Data should always be verified from official websites before applying.</span>
-    </div>
   </main>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    async function generateCode(){
-      const prompt = document.getElementById('prompt').value.trim();
-      const out = document.getElementById('result');
-      if(!prompt){
-        out.textContent = "Please type a question.";
-        return;
-      }
-      out.textContent = "Generating…";
-
-      try{
-        // ⚠ IMPORTANT:
-        // - Yaha real OpenAI API key mat likho.
-        // - Ek backend (Node / Python / PHP) banao jo OpenAI se baat kare,
-        //   aur yahan se us backend ka URL call karo.
-        const res = await fetch("https://api.openai.com/v1/chat/completions", {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            "Authorization": "Bearer YOUR_API_KEY_HERE"
-          },
-          body: JSON.stringify({
-            model: "gpt-4o-mini",
-            messages: [{ role: "user", content: prompt }],
-            max_tokens: 600
-          })
-        });
-
-        const data = await res.json();
-        if(data?.choices && data.choices.length){
-          out.textContent = data.choices[0].message?.content ?? JSON.stringify(data, null, 2);
-        } else {
-          out.textContent = "No response — check API key / quota.";
-        }
-      } catch (err) {
-        out.textContent = "Error: " + err.message;
-      }
-    }
-  </script>
+  <footer class="site-footer">
+    <p><a href="about.html">About</a>·<a href="contact.html">Contact</a>·<a href="privacy.html">Privacy Policy</a></p>
+    <p>&copy; <span id="year">2026</span> Latest Education Hub · Designed by Sandeep Swami</p>
+    <p>Headlines are collected from public news feeds. Always verify details on the official website before applying.</p>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>

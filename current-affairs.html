@@ -1,45 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Current Affairs | Latest Education Hub</title>
   <meta name="description" content="Stay updated with daily current affairs for competitive exams and general awareness.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://sandeepswami7426-oss.github.io/latest-education-hub/current-affairs.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Current Affairs | Latest Education Hub">
+  <meta property="og:description" content="Stay updated with daily current affairs for competitive exams and general awareness.">
+  <meta property="og:url" content="https://sandeepswami7426-oss.github.io/latest-education-hub/current-affairs.html">
+  <meta property="og:image" content="https://sandeepswami7426-oss.github.io/latest-education-hub/logo.png">
+  <link rel="icon" href="logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="images/logo.png" type="image/png">
 </head>
-
 <body>
-  <div style="text-align: center; margin: 20px 0;">
-    <img src="images/logo.png" alt="Latest Education Hub Logo" style="max-width: 200px; border-radius: 8px;">
-  </div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="26" height="26"><span>Latest Education Hub</span></a>
+      <nav class="topbar-nav" aria-label="Main"><a href="index.html">Home</a><a href="jobs.html">Jobs</a><a href="results.html">Results</a><a href="education.html">Education</a><a href="current-affairs.html" class="active" aria-current="page">Current Affairs</a><a href="quizzes.html">Quizzes</a></nav>
+    </div>
+  </header>
 
   <main>
-    <h2>🌐 Current Affairs</h2>
-    <p style="font-size: 0.9em; color: gray;">Last updated manually on 27 September 2025</p>
-
-    <details>
-      <summary>India signs strategic tech pact with Japan for AI and semiconductors</summary>
-      <p>Source: HT Competitive Exams</p>
-    </details>
-
-    <details>
-      <summary>UN General Assembly 2025: Key takeaways from global climate summit</summary>
-      <p>Source: HT Competitive Exams</p>
-    </details>
-
-    <details>
-      <summary>RBI launches digital rupee pilot in 4 cities</summary>
-      <p>Source: HT Competitive Exams</p>
-    </details>
-
-    <section style="margin-top: 30px;">
-      <p><a href="index.html" style="color: #007bff;">🏠 Back to Homepage</a></p>
-      <p><a href="education.html" style="color: #007bff;">📘 View Education News</a></p>
-      <p><a href="jobs.html" style="color: #007bff;">🏛️ View Government Jobs</a></p>
-      <p><a href="results.html" style="color: #007bff;">📊 View Exam Results</a></p>
-      <p><a href="quizzes.html" style="color: #007bff;">🎮 Play Quizzes</a></p>
+    <h1 class="page-title">🌐 Current Affairs</h1>
+    <p class="muted"><!--UPDATED:start-->Auto-updated every few hours<!--UPDATED:end--></p>
+    <section class="card">
+      <ul class="news-list">
+        <!--NEWS:current:start-->
+        <li class="empty">Headlines will appear here after the next automatic update.</li>
+        <!--NEWS:current:end-->
+      </ul>
+    </section>
+    <div class="note">Read headlines for the basics, then check the full article for details that may be asked in exams.</div>
+    <section class="card">
+      <h2>Practice</h2>
+      <ul class="links-list"><li><a href="quizzes.html">Take a General Awareness quiz</a></li></ul>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <p><a href="about.html">About</a>·<a href="contact.html">Contact</a>·<a href="privacy.html">Privacy Policy</a></p>
+    <p>&copy; <span id="year">2026</span> Latest Education Hub · Designed by Sandeep Swami</p>
+    <p>Headlines are collected from public news feeds. Always verify details on the official website before applying.</p>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
