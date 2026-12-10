@@ -1,0 +1,90 @@
+{
+ "aljazeera": {
+  "items": 25,
+  "ok": true
+ },
+ "bbc_hindi": {
+  "items": 37,
+  "ok": true
+ },
+ "bbc_world": {
+  "items": 39,
+  "ok": true
+ },
+ "et_econ": {
+  "items": 50,
+  "ok": true
+ },
+ "et_jobs": {
+  "items": 50,
+  "ok": true
+ },
+ "et_mkts": {
+  "items": 50,
+  "ok": true
+ },
+ "et_nation": {
+  "items": 50,
+  "ok": true
+ },
+ "hindu_bl": {
+  "items": 60,
+  "ok": true
+ },
+ "hindu_econ": {
+  "items": 60,
+  "ok": true
+ },
+ "hindu_edu": {
+  "items": 60,
+  "ok": true
+ },
+ "hindu_nat": {
+  "items": 60,
+  "ok": true
+ },
+ "hindu_world": {
+  "items": 60,
+  "ok": true
+ },
+ "ht_edu": {
+  "items": 29,
+  "ok": true
+ },
+ "ht_exams": {
+  "items": 8,
+  "ok": true
+ },
+ "ht_india": {
+  "items": 100,
+  "ok": true
+ },
+ "ht_jobs": {
+  "items": 2,
+  "ok": true
+ },
+ "ht_world": {
+  "items": 100,
+  "ok": true
+ },
+ "ie_india": {
+  "error": "HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ "mint_econ": {
+  "items": 35,
+  "ok": true
+ },
+ "pib_en": {
+  "items": 20,
+  "ok": true
+ },
+ "pib_hi": {
+  "items": 20,
+  "ok": true
+ },
+ "rbi": {
+  "items": 10,
+  "ok": true
+ }
+}

@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Practice Quizzes | Latest Education Hub</title>
-  <meta name="description" content="Test your knowledge with quizzes on general awareness, the Indian Constitution and Class 10 physics.">
+  <meta name="description" content="Practice quizzes on general awareness, the Indian Constitution and Class 10 physics.">
   <meta name="theme-color" content="#0f172a">
   <link rel="canonical" href="https://sandeepswami7426-oss.github.io/latest-education-hub/quizzes.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Practice Quizzes | Latest Education Hub">
-  <meta property="og:description" content="Test your knowledge with quizzes on general awareness, the Indian Constitution and Class 10 physics.">
+  <meta property="og:description" content="Practice quizzes on general awareness, the Indian Constitution and Class 10 physics.">
   <meta property="og:url" content="https://sandeepswami7426-oss.github.io/latest-education-hub/quizzes.html">
   <meta property="og:image" content="https://sandeepswami7426-oss.github.io/latest-education-hub/logo.png">
   <link rel="icon" href="logo.png" type="image/png">
@@ -18,101 +18,63 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="index.html"><img src="logo.png" alt="" width="26" height="26"><span>Latest Education Hub</span></a>
-      <nav class="topbar-nav" aria-label="Main"><a href="index.html">Home</a><a href="jobs.html">Jobs</a><a href="results.html">Results</a><a href="education.html">Education</a><a href="current-affairs.html">Current Affairs</a><a href="quizzes.html" class="active" aria-current="page">Quizzes</a></nav>
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="30" height="30"><span>Latest Education Hub</span></a>
+      <a class="searchlink" href="search.html" aria-label="Search">🔍</a>
+      <div class="lang" role="group" aria-label="Language"><button class="langbtn" data-l="en" type="button">EN</button><button class="langbtn" data-l="hi" type="button">हिं</button></div>
     </div>
+    <nav class="topbar-nav" aria-label="Main"><a href="index.html"><span class="en">Home</span><span class="hi">होम</span></a><a href="jobs.html"><span class="en">Jobs</span><span class="hi">नौकरी</span></a><a href="results.html"><span class="en">Results</span><span class="hi">रिज़ल्ट</span></a><a href="india.html"><span class="en">India</span><span class="hi">भारत</span></a><a href="business.html"><span class="en">Business</span><span class="hi">बिज़नेस</span></a><a href="world.html"><span class="en">World</span><span class="hi">दुनिया</span></a><a href="govt.html"><span class="en">Govt Notices</span><span class="hi">सरकारी सूचना</span></a><a href="education.html"><span class="en">Education</span><span class="hi">शिक्षा</span></a><a href="current-affairs.html"><span class="en">Current Affairs</span><span class="hi">करेंट अफेयर्स</span></a><a href="quizzes.html" class=active aria-current=page><span class="en">Quizzes</span><span class="hi">क्विज़</span></a></nav>
   </header>
 
   <main>
-    <h1 class="page-title">🎮 Practice Quizzes</h1>
-    <p class="muted">Pick a topic and answer 5 questions. You see the correct answer after each one.</p>
-    <section class="card" id="quiz-box" aria-live="polite">
-      <noscript>Please turn on JavaScript to play the quizzes.</noscript>
-    </section>
+    <h1 class="page-title">🎮 <span class="en">Practice Quizzes</span><span class="hi">प्रैक्टिस क्विज़</span></h1>
+    <p class="muted"><span class="en">Pick a topic and answer 5 questions. You see the correct answer after each one.</span><span class="hi">विषय चुनें और 5 सवालों के जवाब दें। हर सवाल के बाद सही जवाब दिखेगा।</span></p>
+    <section class="card" id="quiz-box" aria-live="polite"><noscript>Please turn on JavaScript to play.</noscript></section>
   </main>
 
   <footer class="site-footer">
-    <p><a href="about.html">About</a>·<a href="contact.html">Contact</a>·<a href="privacy.html">Privacy Policy</a></p>
-    <p>&copy; <span id="year">2026</span> Latest Education Hub · Designed by Sandeep Swami</p>
-    <p>Headlines are collected from public news feeds. Always verify details on the official website before applying.</p>
+    <p><a href="about.html"><span class="en">About</span><span class="hi">हमारे बारे में</span></a> · <a href="contact.html"><span class="en">Contact</span><span class="hi">संपर्क</span></a> · <a href="privacy.html"><span class="en">Privacy Policy</span><span class="hi">प्राइवेसी पॉलिसी</span></a> · <a href="search.html"><span class="en">Search</span><span class="hi">खोजें</span></a></p>
+    <p>&copy; <span id="year">2026</span> Latest Education Hub · Sandeep Swami</p>
+    <p><span class="en">Headlines come from public news feeds and link to the original article. This is not an official government website. Always verify details on the official website before you apply or pay any fee.</span><span class="hi">खबरें सार्वजनिक न्यूज़ फ़ीड से ली जाती हैं और हर खबर मूल लेख से जुड़ी है। यह सरकारी वेबसाइट नहीं है। आवेदन करने या कोई शुल्क देने से पहले आधिकारिक वेबसाइट पर जानकारी ज़रूर जाँचें।</span></p>
   </footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-  <script>
-  var QUIZZES = [
-    {id:"gk", title:"🧠 General Awareness Quiz", questions:[
-      {q:"Which is the largest state of India by area?", o:["Madhya Pradesh","Rajasthan","Maharashtra","Uttar Pradesh"], a:1, e:"Rajasthan is the largest Indian state by area."},
-      {q:"Who was the first Prime Minister of India?", o:["Sardar Vallabhbhai Patel","Lal Bahadur Shastri","Jawaharlal Nehru","Dr. Rajendra Prasad"], a:2, e:"Jawaharlal Nehru became the first Prime Minister in 1947."},
-      {q:"Which body conducts the Civil Services Examination (CSE)?", o:["SSC","UPSC","NTA","IBPS"], a:1, e:"The Union Public Service Commission (UPSC) conducts the CSE."},
-      {q:"Where is the headquarters of the Reserve Bank of India?", o:["New Delhi","Kolkata","Chennai","Mumbai"], a:3, e:"The RBI headquarters is in Mumbai."},
-      {q:"In which year was the National Education Policy (NEP) approved by the Union Cabinet?", o:["2014","2017","2020","2023"], a:2, e:"The Union Cabinet approved NEP in July 2020."}
-    ]},
-    {id:"polity", title:"📚 Constitution of India Quiz", questions:[
-      {q:"Who is known as the Father of the Indian Constitution?", o:["Mahatma Gandhi","Dr. B. R. Ambedkar","Jawaharlal Nehru","Sardar Patel"], a:1, e:"Dr. B. R. Ambedkar chaired the Drafting Committee."},
-      {q:"The Constitution of India came into force on:", o:["15 August 1947","26 November 1949","26 January 1950","2 October 1950"], a:2, e:"It came into force on 26 January 1950, celebrated as Republic Day."},
-      {q:"How many Fundamental Rights does the Constitution currently provide?", o:["5","6","7","8"], a:1, e:"There are six. The Right to Property was removed from this list by the 44th Amendment."},
-      {q:"Article 21 deals with:", o:["Equality before law","Freedom of speech","Protection of life and personal liberty","Right to education"], a:2, e:"Article 21 protects life and personal liberty."},
-      {q:"Who was the permanent Chairman of the Constituent Assembly?", o:["Dr. Rajendra Prasad","Dr. B. R. Ambedkar","C. Rajagopalachari","K. M. Munshi"], a:0, e:"Dr. Rajendra Prasad presided over the Constituent Assembly."}
-    ]},
-    {id:"physics", title:"🔬 Science Quiz: Class 10 Physics", questions:[
-      {q:"What is the SI unit of electric current?", o:["Volt","Ohm","Ampere","Watt"], a:2, e:"Electric current is measured in amperes (A)."},
-      {q:"According to Ohm's law, at constant temperature the current through a conductor is directly proportional to:", o:["Resistance","Potential difference","Length","Power"], a:1, e:"V = IR, so current is proportional to the potential difference."},
-      {q:"Which mirror is used as a rear-view mirror in vehicles?", o:["Plane mirror","Concave mirror","Convex mirror","Cylindrical mirror"], a:2, e:"A convex mirror gives a wider field of view and an erect image."},
-      {q:"What is the focal length of a lens whose power is +2 D?", o:["2 cm","20 cm","50 cm","200 cm"], a:2, e:"Focal length = 1 / power = 1/2 m = 50 cm."},
-      {q:"The image formed by a plane mirror is:", o:["Real and inverted","Virtual and erect","Real and erect","Virtual and inverted"], a:1, e:"A plane mirror forms a virtual, erect image of the same size."}
-    ]}
-  ];
-
+  <script src="app.js"></script>
+<script>
+(function(){
+  var Q = [{"id": "gk", "title": "🧠 General Awareness", "questions": [{"q": "Which is the largest state of India by area?", "o": ["Madhya Pradesh", "Rajasthan", "Maharashtra", "Uttar Pradesh"], "a": 1, "e": "Rajasthan is the largest Indian state by area."}, {"q": "Who was the first Prime Minister of India?", "o": ["Sardar Vallabhbhai Patel", "Lal Bahadur Shastri", "Jawaharlal Nehru", "Dr. Rajendra Prasad"], "a": 2, "e": "Jawaharlal Nehru became the first Prime Minister in 1947."}, {"q": "Which body conducts the Civil Services Examination (CSE)?", "o": ["SSC", "UPSC", "NTA", "IBPS"], "a": 1, "e": "The Union Public Service Commission (UPSC) conducts the CSE."}, {"q": "Where is the headquarters of the Reserve Bank of India?", "o": ["New Delhi", "Kolkata", "Chennai", "Mumbai"], "a": 3, "e": "The RBI headquarters is in Mumbai."}, {"q": "In which year was the National Education Policy (NEP) approved by the Union Cabinet?", "o": ["2014", "2017", "2020", "2023"], "a": 2, "e": "The Union Cabinet approved NEP in July 2020."}]}, {"id": "polity", "title": "📚 Constitution of India", "questions": [{"q": "Who is known as the Father of the Indian Constitution?", "o": ["Mahatma Gandhi", "Dr. B. R. Ambedkar", "Jawaharlal Nehru", "Sardar Patel"], "a": 1, "e": "Dr. B. R. Ambedkar chaired the Drafting Committee."}, {"q": "The Constitution of India came into force on:", "o": ["15 August 1947", "26 November 1949", "26 January 1950", "2 October 1950"], "a": 2, "e": "It came into force on 26 January 1950, celebrated as Republic Day."}, {"q": "How many Fundamental Rights does the Constitution currently provide?", "o": ["5", "6", "7", "8"], "a": 1, "e": "There are six. The Right to Property was removed from this list by the 44th Amendment."}, {"q": "Article 21 deals with:", "o": ["Equality before law", "Freedom of speech", "Protection of life and personal liberty", "Right to education"], "a": 2, "e": "Article 21 protects life and personal liberty."}, {"q": "Who was the permanent Chairman of the Constituent Assembly?", "o": ["Dr. Rajendra Prasad", "Dr. B. R. Ambedkar", "C. Rajagopalachari", "K. M. Munshi"], "a": 0, "e": "Dr. Rajendra Prasad presided over the Constituent Assembly."}]}, {"id": "physics", "title": "🔬 Class 10 Physics", "questions": [{"q": "What is the SI unit of electric current?", "o": ["Volt", "Ohm", "Ampere", "Watt"], "a": 2, "e": "Electric current is measured in amperes (A)."}, {"q": "According to Ohm's law, at constant temperature the current through a conductor is directly proportional to:", "o": ["Resistance", "Potential difference", "Length", "Power"], "a": 1, "e": "V = IR, so current is proportional to the potential difference."}, {"q": "Which mirror is used as a rear-view mirror in vehicles?", "o": ["Plane mirror", "Concave mirror", "Convex mirror", "Cylindrical mirror"], "a": 2, "e": "A convex mirror gives a wider field of view and an erect image."}, {"q": "What is the focal length of a lens whose power is +2 D?", "o": ["2 cm", "20 cm", "50 cm", "200 cm"], "a": 2, "e": "Focal length = 1 / power = 1/2 m = 50 cm."}, {"q": "The image formed by a plane mirror is:", "o": ["Real and inverted", "Virtual and erect", "Real and erect", "Virtual and inverted"], "a": 1, "e": "A plane mirror forms a virtual, erect image of the same size."}]}];
   var box = document.getElementById('quiz-box');
   function esc(s){ var d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
-
   function showList(){
     var h = '<div class="quiz-pick">';
-    QUIZZES.forEach(function(z){
-      h += '<button class="btn" data-id="'+z.id+'">'+esc(z.title)+' <small>(5 questions)</small></button>';
-    });
+    Q.forEach(function(z){ h += '<button class="btn" data-id="'+z.id+'">'+esc(z.title)+' <small>(5)</small></button>'; });
     box.innerHTML = h + '</div>';
-    box.querySelectorAll('button[data-id]').forEach(function(b){
-      b.onclick = function(){ start(b.getAttribute('data-id')); };
-    });
+    box.querySelectorAll('button[data-id]').forEach(function(b){ b.onclick = function(){ start(b.getAttribute('data-id')); }; });
   }
-
   function start(id){
-    var quiz = QUIZZES.filter(function(z){ return z.id === id; })[0];
-    var i = 0, score = 0;
+    var quiz = Q.filter(function(z){ return z.id === id; })[0], i = 0, score = 0;
     function render(){
       var q = quiz.questions[i];
-      var h = '<p class="progress">'+esc(quiz.title)+' · Question '+(i+1)+' of '+quiz.questions.length+'</p>';
-      h += '<h2>'+esc(q.q)+'</h2>';
+      var h = '<p class="progress">'+esc(quiz.title)+' · '+(i+1)+' / '+quiz.questions.length+'</p><h2>'+esc(q.q)+'</h2>';
       q.o.forEach(function(t, k){ h += '<button class="opt" data-k="'+k+'">'+esc(t)+'</button>'; });
-      h += '<div id="fb"></div>';
-      box.innerHTML = h;
-      box.querySelectorAll('.opt').forEach(function(b){
-        b.onclick = function(){ answer(parseInt(b.getAttribute('data-k'), 10)); };
-      });
+      box.innerHTML = h + '<div id="fb"></div>';
+      box.querySelectorAll('.opt').forEach(function(b){ b.onclick = function(){ answer(parseInt(b.getAttribute('data-k'), 10)); }; });
     }
     function answer(k){
       var q = quiz.questions[i];
-      box.querySelectorAll('.opt').forEach(function(b, idx){
-        b.disabled = true;
-        if (idx === q.a) b.classList.add('right');
-        else if (idx === k) b.classList.add('wrong');
-      });
+      box.querySelectorAll('.opt').forEach(function(b, idx){ b.disabled = true; if (idx === q.a) b.classList.add('right'); else if (idx === k) b.classList.add('wrong'); });
       if (k === q.a) score++;
       var last = (i === quiz.questions.length - 1);
-      var fb = (k === q.a ? '✅ Correct! ' : '❌ Not quite. ') + esc(q.e);
-      document.getElementById('fb').innerHTML = '<p class="explain">'+fb+'</p><p style="margin-top:10px"><button class="btn" id="next">'+(last ? 'See result' : 'Next question')+'</button></p>';
+      document.getElementById('fb').innerHTML = '<p class="explain">'+(k === q.a ? '✅ ' : '❌ ')+esc(q.e)+'</p><p style="margin-top:10px"><button class="btn" id="next">'+(last ? 'Result' : 'Next')+' →</button></p>';
       document.getElementById('next').onclick = function(){ if (last) finish(); else { i++; render(); } };
     }
     function finish(){
       var n = quiz.questions.length;
-      var msg = score === n ? 'Perfect score! 🎉' : (score >= 3 ? 'Good job! Keep practising.' : 'Keep practising, you will improve.');
-      box.innerHTML = '<h2>Your score: '+score+' / '+n+'</h2><p>'+msg+'</p><p style="margin-top:12px"><button class="btn" id="again">Try again</button> <button class="btn secondary" id="all">All quizzes</button></p>';
+      box.innerHTML = '<h2>Score: '+score+' / '+n+'</h2><p style="margin-top:12px"><button class="btn" id="again">Try again</button> <button class="btn secondary" id="all">All quizzes</button></p>';
       document.getElementById('again').onclick = function(){ start(id); };
       document.getElementById('all').onclick = showList;
     }
     render();
   }
   showList();
-  </script>
+})();
+</script>
 </body>
 </html>

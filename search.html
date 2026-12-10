@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search | Latest Education Hub</title>
+  <meta name="description" content="Search jobs, results and news.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://sandeepswami7426-oss.github.io/latest-education-hub/search.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Search | Latest Education Hub">
+  <meta property="og:description" content="Search jobs, results and news.">
+  <meta property="og:url" content="https://sandeepswami7426-oss.github.io/latest-education-hub/search.html">
+  <meta property="og:image" content="https://sandeepswami7426-oss.github.io/latest-education-hub/logo.png">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="30" height="30"><span>Latest Education Hub</span></a>
+      <a class="searchlink" href="search.html" aria-label="Search">🔍</a>
+      <div class="lang" role="group" aria-label="Language"><button class="langbtn" data-l="en" type="button">EN</button><button class="langbtn" data-l="hi" type="button">हिं</button></div>
+    </div>
+    <nav class="topbar-nav" aria-label="Main"><a href="index.html"><span class="en">Home</span><span class="hi">होम</span></a><a href="jobs.html"><span class="en">Jobs</span><span class="hi">नौकरी</span></a><a href="results.html"><span class="en">Results</span><span class="hi">रिज़ल्ट</span></a><a href="india.html"><span class="en">India</span><span class="hi">भारत</span></a><a href="business.html"><span class="en">Business</span><span class="hi">बिज़नेस</span></a><a href="world.html"><span class="en">World</span><span class="hi">दुनिया</span></a><a href="govt.html"><span class="en">Govt Notices</span><span class="hi">सरकारी सूचना</span></a><a href="education.html"><span class="en">Education</span><span class="hi">शिक्षा</span></a><a href="current-affairs.html"><span class="en">Current Affairs</span><span class="hi">करेंट अफेयर्स</span></a><a href="quizzes.html"><span class="en">Quizzes</span><span class="hi">क्विज़</span></a></nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">🔍 <span class="en">Search</span><span class="hi">खोजें</span></h1>
+    <form class="searchbar" action="search.html" method="get" role="search"><input id="sq" type="search" name="q" aria-label="Search" placeholder="Search jobs, results, news… / खोजें"><button class="btn" type="submit"><span class="en">Search</span><span class="hi">खोजें</span></button></form>
+    <p class="muted" id="sinfo"></p>
+    <section class="card"><ul class="news-list" id="sresults"></ul></section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="about.html"><span class="en">About</span><span class="hi">हमारे बारे में</span></a> · <a href="contact.html"><span class="en">Contact</span><span class="hi">संपर्क</span></a> · <a href="privacy.html"><span class="en">Privacy Policy</span><span class="hi">प्राइवेसी पॉलिसी</span></a> · <a href="search.html"><span class="en">Search</span><span class="hi">खोजें</span></a></p>
+    <p>&copy; <span id="year">2026</span> Latest Education Hub · Sandeep Swami</p>
+    <p><span class="en">Headlines come from public news feeds and link to the original article. This is not an official government website. Always verify details on the official website before you apply or pay any fee.</span><span class="hi">खबरें सार्वजनिक न्यूज़ फ़ीड से ली जाती हैं और हर खबर मूल लेख से जुड़ी है। यह सरकारी वेबसाइट नहीं है। आवेदन करने या कोई शुल्क देने से पहले आधिकारिक वेबसाइट पर जानकारी ज़रूर जाँचें।</span></p>
+  </footer>
+  <script src="app.js"></script>
+<script>
+(function(){
+  var CATS = {"jobs": ["Government Jobs", "सरकारी नौकरी"], "results": ["Results and Admit Cards", "रिज़ल्ट और एडमिट कार्ड"], "education": ["Education News", "शिक्षा समाचार"], "india": ["India News", "भारत समाचार"], "business": ["Business and Economy", "बिज़नेस और अर्थव्यवस्था"], "world": ["World News", "दुनिया की खबरें"], "govt": ["Government Notices", "सरकारी सूचनाएँ"], "exams": ["Current Affairs and Exams", "करेंट अफेयर्स और परीक्षा"], "jobpost": ["Job post", "जॉब पोस्ट"]};
+  var p = new URLSearchParams(location.search), q = (p.get('q') || '').trim();
+  var input = document.getElementById('sq'), out = document.getElementById('sresults'), info = document.getElementById('sinfo');
+  input.value = q;
+  function esc(s){ var d=document.createElement('div'); d.textContent=s==null?'':String(s); return d.innerHTML; }
+  function attr(s){ return esc(s).replace(/"/g,'&quot;'); }
+  if (!q){ info.innerHTML = '<span class="en">Type something to search.</span><span class="hi">खोजने के लिए कुछ लिखें।</span>'; return; }
+  fetch('data/search.json').then(function(r){ return r.json(); }).then(function(d){
+    var words = q.toLowerCase().split(/\s+/).filter(Boolean);
+    var hits = d.items.filter(function(i){
+      var hay = (i.t + ' ' + (i.x || '')).toLowerCase();
+      return words.every(function(w){ return hay.indexOf(w) !== -1; });
+    }).slice(0, 100);
+    if (!hits.length){ info.innerHTML = '<span class="en">No results found.</span><span class="hi">कोई नतीजा नहीं मिला।</span>'; return; }
+    info.innerHTML = hits.length + ' <span class="en">results</span><span class="hi">नतीजे</span>';
+    out.innerHTML = hits.map(function(i){
+      var c = CATS[i.c] || ['', i.c], ext = /^https?:/.test(i.l);
+      return '<li data-l="'+attr(i.g || 'en')+'"><span class="tag"><span class="en">'+esc(c[0])+'</span><span class="hi">'+esc(c[1])+'</span></span>' +
+        '<a href="'+attr(i.l)+'"'+(ext?' target="_blank" rel="noopener noreferrer"':'')+'>'+esc(i.t)+'</a>' +
+        '<span class="meta">'+esc(i.s || '')+(i.d ? ' · <time datetime="'+attr(i.d)+'"></time>' : '')+'</span></li>';
+    }).join('');
+    if (window.LEH) window.LEH.refresh();
+  }).catch(function(){ info.textContent = 'Search is not available right now.'; });
+})();
+</script>
+</body>
+</html>
