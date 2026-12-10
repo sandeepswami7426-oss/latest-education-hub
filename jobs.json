@@ -1,0 +1,27 @@
+{
+  "_how_to": "Add each job as one block inside the jobs list. Copy the SAMPLE block, change the text, and remove the line  \"draft\": true  to publish it. Dates must be YYYY-MM-DD. apply_link must be the OFFICIAL website. Fields ending in _hi are the Hindi text (optional).",
+  "jobs": [
+    {
+      "draft": true,
+      "title": "SAMPLE: Constable Recruitment 2026",
+      "title_hi": "नमूना: कांस्टेबल भर्ती 2026",
+      "org": "Name of the department",
+      "org_hi": "विभाग का नाम",
+      "posts": "1,000",
+      "qualification": "12th pass",
+      "qualification_hi": "12वीं पास",
+      "age": "18 to 25 years",
+      "salary": "As per rules",
+      "fee": "General Rs 100, SC/ST free",
+      "selection": "Written exam, physical test",
+      "start_date": "2026-12-15",
+      "last_date": "2027-01-15",
+      "apply_link": "https://official-website.gov.in/apply",
+      "notification_link": "https://official-website.gov.in/notice.pdf",
+      "how_to_apply": ["Open the official website", "Register and fill the form", "Pay the fee and submit"],
+      "how_to_apply_hi": ["आधिकारिक वेबसाइट खोलें", "रजिस्टर करके फ़ॉर्म भरें", "शुल्क देकर सबमिट करें"],
+      "important_links": [{"label": "Official website", "url": "https://official-website.gov.in"}],
+      "notes": "Optional note."
+    }
+  ]
+}
