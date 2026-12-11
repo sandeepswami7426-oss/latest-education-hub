@@ -1,5 +1,4 @@
 name: Update site
-
 on:
   schedule:
     - cron: '15 */3 * * *'
@@ -8,24 +7,19 @@ on:
     paths:
       - 'jobs.json'
       - 'site.json'
-      - 'build_site.py'
-
+      - 'build_site*.py'
 permissions:
   contents: write
-
 concurrency:
   group: update-news
   cancel-in-progress: false
-
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - name: Build site
-        run: python3 build_site.py
-
+        run: python3 "$(ls build_site*.py | sort -V | tail -1)"
       - name: Commit changes
         run: |
           git config user.name  "github-actions[bot]"
