@@ -1,6 +1,14 @@
 {
+ "aajtak_hi": {
+  "items": 147,
+  "ok": true
+ },
  "aljazeera": {
   "items": 25,
+  "ok": true
+ },
+ "amar_hi": {
+  "items": 11,
   "ok": true
  },
  "bbc_hindi": {
@@ -10,6 +18,10 @@
  "bbc_world": {
   "items": 31,
   "ok": true
+ },
+ "cbhaskar_hi": {
+  "error": "no items found in feed",
+  "ok": false
  },
  "et_econ": {
   "items": 50,
@@ -48,7 +60,7 @@
   "ok": true
  },
  "ht_edu": {
-  "items": 29,
+  "items": 28,
   "ok": true
  },
  "ht_exams": {
@@ -73,6 +85,22 @@
  },
  "mint_econ": {
   "items": 35,
+  "ok": true
+ },
+ "n18_biz_hi": {
+  "error": "HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ "n18_edu_hi": {
+  "error": "HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ "n18_hi": {
+  "error": "HTTP Error 403: Forbidden",
+  "ok": false
+ },
+ "ndtv_hi": {
+  "items": 100,
   "ok": true
  },
  "pib_en": {
