@@ -1,15 +1,44 @@
 {
-  "_how_to": "Add each job as one block inside the jobs list. Copy the SAMPLE block, change the text, and remove the line  \"draft\": true  to publish it. Dates must be YYYY-MM-DD. apply_link must be the OFFICIAL website. Fields ending in _hi are the Hindi text (optional).",
+  "_how_to": "Add each job as one block inside the jobs list. Copy a block, change the text, and remove the line  \"draft\": true  to publish. Dates must be YYYY-MM-DD. apply_link must be the OFFICIAL website. Fields ending in _hi are the Hindi text (optional).",
   "jobs": [
+    {
+      "title": "Bank of Baroda Recruitment 2026: 243 Manager and other posts",
+      "title_hi": "बैंक ऑफ बड़ौदा भर्ती 2026: 243 मैनेजर और अन्य पद",
+      "org": "Bank of Baroda",
+      "org_hi": "बैंक ऑफ बड़ौदा",
+      "posts": "243 (Manager 103, Deputy Manager 107, AVP 28, Deputy VP 3, Company Secretariat 2)",
+      "qualification": "As per the official notification (differs by post). Please read it before applying.",
+      "qualification_hi": "आधिकारिक अधिसूचना के अनुसार (पद के हिसाब से अलग)। आवेदन से पहले ज़रूर पढ़ें।",
+      "age": "As per the official notification",
+      "salary": "As per the bank rules",
+      "fee": "UR/EWS/OBC Rs 850 + gateway charges; SC/ST/PwD/ESM/Women Rs 175 + gateway charges",
+      "selection": "As per the official notification",
+      "start_date": "2026-12-08",
+      "last_date": "2026-12-28",
+      "apply_link": "https://www.bankofbaroda.bank.in",
+      "how_to_apply": [
+        "Open bankofbaroda.bank.in and go to Careers, then Current Opportunities",
+        "Find the 2026 notification for these posts and read eligibility",
+        "Register, fill the form, upload photo, signature and documents",
+        "Pay the fee for your category and submit",
+        "Download and keep a printout of the confirmation page"
+      ],
+      "how_to_apply_hi": [
+        "bankofbaroda.bank.in खोलें और Careers, फिर Current Opportunities में जाएँ",
+        "इन पदों की 2026 अधिसूचना ढूँढकर योग्यता पढ़ें",
+        "रजिस्टर करें, फ़ॉर्म भरें, फोटो, हस्ताक्षर और दस्तावेज़ अपलोड करें",
+        "अपनी श्रेणी का शुल्क देकर सबमिट करें",
+        "कन्फर्मेशन पेज डाउनलोड करके प्रिंट रख लें"
+      ],
+      "important_links": [{"label": "Bank of Baroda official website", "url": "https://www.bankofbaroda.bank.in"}],
+      "notes": "Dates and fee are taken from news reports. Always confirm on the official website before applying."
+    },
     {
       "draft": true,
       "title": "SAMPLE: Constable Recruitment 2026",
-      "title_hi": "नमूना: कांस्टेबल भर्ती 2026",
       "org": "Name of the department",
-      "org_hi": "विभाग का नाम",
       "posts": "1,000",
       "qualification": "12th pass",
-      "qualification_hi": "12वीं पास",
       "age": "18 to 25 years",
       "salary": "As per rules",
       "fee": "General Rs 100, SC/ST free",
@@ -17,9 +46,7 @@
       "start_date": "2026-12-15",
       "last_date": "2027-01-15",
       "apply_link": "https://official-website.gov.in/apply",
-      "notification_link": "https://official-website.gov.in/notice.pdf",
       "how_to_apply": ["Open the official website", "Register and fill the form", "Pay the fee and submit"],
-      "how_to_apply_hi": ["आधिकारिक वेबसाइट खोलें", "रजिस्टर करके फ़ॉर्म भरें", "शुल्क देकर सबमिट करें"],
       "important_links": [{"label": "Official website", "url": "https://official-website.gov.in"}],
       "notes": "Optional note."
     }
