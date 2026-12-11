@@ -76,4 +76,24 @@ ol{padding-left:22px;margin-top:6px}ol li{padding:3px 0}
 .site-footer{max-width:1000px;margin:20px auto 0;padding:16px;text-align:center;font-size:12px;color:#6b7280}
 .site-footer a{color:#4b5563}
 .site-footer p{margin:4px 0}
-@media (max-width:560px){.hero h1{font-size:23px}main{padding:12px}.brand span{display:none}.cols{grid-template-columns:1fr}.facts th{width:42%}}
+.topbar::after{content:"";display:block;height:3px;background:linear-gradient(90deg,#ff9933 0 33.3%,#fff 33.3% 66.6%,#138808 66.6%)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.tile{display:flex;flex-direction:column;gap:3px;padding:14px;border-radius:16px;color:#fff;text-decoration:none;box-shadow:0 6px 16px rgba(15,23,42,.15);transition:transform .15s}
+.tile:hover{transform:translateY(-3px)}
+.tile .ti{font-size:26px}.tile b{font-size:16px}.tile small{font-size:12px;opacity:.9;line-height:1.35}
+.t-jobs{background:linear-gradient(135deg,#1d4ed8,#3b82f6)}.t-res{background:linear-gradient(135deg,#7c3aed,#a78bfa)}
+.t-ca{background:linear-gradient(135deg,#ea580c,#fb923c)}.t-edu{background:linear-gradient(135deg,#059669,#34d399)}
+.t-quiz{background:linear-gradient(135deg,#db2777,#f472b6)}
+.ticker{display:flex;align-items:center;background:#0f172a;color:#fff;border-radius:12px;overflow:hidden;margin:12px 0}
+.tk-label{background:#dc2626;font-weight:800;font-size:12px;letter-spacing:.5px;padding:10px 12px;white-space:nowrap}
+.tk-wrap{overflow:hidden;flex:1}
+.tk{list-style:none;display:inline-flex;gap:40px;white-space:nowrap;padding-left:100%;animation:tk 90s linear infinite}
+.tk:hover{animation-play-state:paused}
+.tk li a{color:#e2e8f0;text-decoration:none;font-size:14px}
+@keyframes tk{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.tk{animation:none;padding-left:0;overflow-x:auto}}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:12px 0 0;padding-bottom:4px}
+.chips::-webkit-scrollbar{display:none}
+.chip-f{border:1px solid #cbd5e1;background:#fff;color:var(--ink);border-radius:999px;padding:6px 14px;font-size:13.5px;cursor:pointer;white-space:nowrap;font-family:inherit}
+.chip-f.on{background:var(--blue);border-color:var(--blue);color:#fff}
+@media (max-width:560px){.t-quiz{grid-column:1/-1}.hero h1{font-size:23px}main{padding:12px}.brand span{display:none}.cols{grid-template-columns:1fr}.facts th{width:42%}}

@@ -4,11 +4,11 @@
   "ok": true
  },
  "bbc_hindi": {
-  "items": 37,
+  "items": 36,
   "ok": true
  },
  "bbc_world": {
-  "items": 39,
+  "items": 31,
   "ok": true
  },
  "et_econ": {
@@ -52,7 +52,7 @@
   "ok": true
  },
  "ht_exams": {
-  "items": 8,
+  "items": 6,
   "ok": true
  },
  "ht_india": {
@@ -60,7 +60,7 @@
   "ok": true
  },
  "ht_jobs": {
-  "items": 2,
+  "items": 3,
   "ok": true
  },
  "ht_world": {

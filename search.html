@@ -22,7 +22,7 @@
       <a class="searchlink" href="search.html" aria-label="Search">🔍</a>
       <div class="lang" role="group" aria-label="Language"><button class="langbtn" data-l="en" type="button">EN</button><button class="langbtn" data-l="hi" type="button">हिं</button></div>
     </div>
-    <nav class="topbar-nav" aria-label="Main"><a href="index.html"><span class="en">Home</span><span class="hi">होम</span></a><a href="jobs.html"><span class="en">Jobs</span><span class="hi">नौकरी</span></a><a href="results.html"><span class="en">Results</span><span class="hi">रिज़ल्ट</span></a><a href="india.html"><span class="en">India</span><span class="hi">भारत</span></a><a href="business.html"><span class="en">Business</span><span class="hi">बिज़नेस</span></a><a href="world.html"><span class="en">World</span><span class="hi">दुनिया</span></a><a href="govt.html"><span class="en">Govt Notices</span><span class="hi">सरकारी सूचना</span></a><a href="education.html"><span class="en">Education</span><span class="hi">शिक्षा</span></a><a href="current-affairs.html"><span class="en">Current Affairs</span><span class="hi">करेंट अफेयर्स</span></a><a href="quizzes.html"><span class="en">Quizzes</span><span class="hi">क्विज़</span></a></nav>
+    <nav class="topbar-nav" aria-label="Main"><a href="education.html"><span class="en">Education Updates</span><span class="hi">शिक्षा अपडेट</span></a><a href="jobs.html"><span class="en">Government Jobs</span><span class="hi">सरकारी नौकरी</span></a><a href="current-affairs.html"><span class="en">Latest News</span><span class="hi">ताज़ा खबरें</span></a><a href="results.html"><span class="en">Results</span><span class="hi">रिज़ल्ट</span></a><a href="quizzes.html"><span class="en">Quizzes</span><span class="hi">क्विज़</span></a></nav>
   </header>
 
   <main>
@@ -40,7 +40,7 @@
   <script src="app.js"></script>
 <script>
 (function(){
-  var CATS = {"jobs": ["Government Jobs", "सरकारी नौकरी"], "results": ["Results and Admit Cards", "रिज़ल्ट और एडमिट कार्ड"], "education": ["Education News", "शिक्षा समाचार"], "india": ["India News", "भारत समाचार"], "business": ["Business and Economy", "बिज़नेस और अर्थव्यवस्था"], "world": ["World News", "दुनिया की खबरें"], "govt": ["Government Notices", "सरकारी सूचनाएँ"], "exams": ["Current Affairs and Exams", "करेंट अफेयर्स और परीक्षा"], "jobpost": ["Job post", "जॉब पोस्ट"]};
+  var CATS = {"jobs": ["Government Jobs", "सरकारी नौकरी"], "results": ["Results and Admit Cards", "रिज़ल्ट और एडमिट कार्ड"], "education": ["Education Updates", "शिक्षा अपडेट"], "india": ["India News", "भारत समाचार"], "business": ["Business and Economy", "बिज़नेस और अर्थव्यवस्था"], "world": ["World News", "दुनिया की खबरें"], "govt": ["Government Notices", "सरकारी सूचनाएँ"], "exams": ["Exam Prep", "परीक्षा तैयारी"], "jobpost": ["Job post", "जॉब पोस्ट"]};
   var p = new URLSearchParams(location.search), q = (p.get('q') || '').trim();
   var input = document.getElementById('sq'), out = document.getElementById('sresults'), info = document.getElementById('sinfo');
   input.value = q;
