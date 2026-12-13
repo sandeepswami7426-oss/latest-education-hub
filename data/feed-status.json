@@ -1,6 +1,6 @@
 {
  "aajtak_hi": {
-  "items": 145,
+  "items": 143,
   "ok": true
  },
  "aljazeera": {
@@ -36,7 +36,7 @@
   "ok": true
  },
  "bbc_world": {
-  "items": 29,
+  "items": 32,
   "ok": true
  },
  "et_econ": {
@@ -76,11 +76,11 @@
   "ok": true
  },
  "ht_edu": {
-  "items": 13,
+  "items": 6,
   "ok": true
  },
  "ht_exams": {
-  "items": 3,
+  "items": 1,
   "ok": true
  },
  "ht_india": {
@@ -88,7 +88,7 @@
   "ok": true
  },
  "ht_jobs": {
-  "items": 3,
+  "items": 1,
   "ok": true
  },
  "ht_world": {
