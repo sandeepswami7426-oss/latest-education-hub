@@ -36,7 +36,7 @@
   "ok": true
  },
  "bbc_world": {
-  "items": 22,
+  "items": 23,
   "ok": true
  },
  "et_econ": {
@@ -76,7 +76,7 @@
   "ok": true
  },
  "ht_edu": {
-  "items": 13,
+  "items": 8,
   "ok": true
  },
  "ht_exams": {
@@ -88,7 +88,7 @@
   "ok": true
  },
  "ht_jobs": {
-  "items": 2,
+  "items": 1,
   "ok": true
  },
  "ht_world": {
