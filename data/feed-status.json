@@ -1,6 +1,6 @@
 {
  "aajtak_hi": {
-  "items": 126,
+  "items": 128,
   "ok": true
  },
  "aljazeera": {
@@ -36,7 +36,7 @@
   "ok": true
  },
  "bbc_world": {
-  "items": 28,
+  "items": 23,
   "ok": true
  },
  "et_econ": {
@@ -108,8 +108,8 @@
   "ok": true
  },
  "pib_hi": {
-  "items": 20,
-  "ok": true
+  "error": "no items found in feed",
+  "ok": false
  },
  "rbi": {
   "items": 10,
