@@ -36,7 +36,7 @@
   "ok": true
  },
  "bbc_world": {
-  "items": 27,
+  "items": 28,
   "ok": true
  },
  "et_econ": {
@@ -104,12 +104,12 @@
   "ok": true
  },
  "pib_en": {
-  "error": "no items found in feed",
-  "ok": false
+  "items": 20,
+  "ok": true
  },
  "pib_hi": {
-  "error": "no items found in feed",
-  "ok": false
+  "items": 20,
+  "ok": true
  },
  "rbi": {
   "items": 10,
