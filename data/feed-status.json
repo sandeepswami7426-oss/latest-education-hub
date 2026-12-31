@@ -36,7 +36,7 @@
   "ok": true
  },
  "bbc_world": {
-  "items": 33,
+  "items": 37,
   "ok": true
  },
  "et_econ": {
@@ -112,7 +112,7 @@
   "ok": true
  },
  "rbi": {
-  "items": 10,
-  "ok": true
+  "error": "HTTP Error 404: Not Found",
+  "ok": false
  }
 }
