@@ -1,6 +1,6 @@
 {
  "aajtak_hi": {
-  "items": 127,
+  "items": 128,
   "ok": true
  },
  "aljazeera": {
@@ -36,7 +36,7 @@
   "ok": true
  },
  "bbc_world": {
-  "items": 37,
+  "items": 41,
   "ok": true
  },
  "et_econ": {
@@ -76,7 +76,7 @@
   "ok": true
  },
  "ht_edu": {
-  "items": 2,
+  "items": 3,
   "ok": true
  },
  "ht_exams": {
@@ -112,7 +112,7 @@
   "ok": true
  },
  "rbi": {
-  "error": "HTTP Error 404: Not Found",
+  "error": "no items found in feed",
   "ok": false
  }
 }
